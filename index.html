@@ -1,13 +1,57 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/png" href="/src/assets/images/favicon.png" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>VYZE Labs | Sign in. Shine out.</title>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/png" href="/src/assets/images/favicon.png" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VYZE Labs | Sign in. Shine out.</title>
+
+  <!-- SEO Meta Tags -->
+  <meta name="description"
+    content="VYZE Labs crafts immersive digital experiences that captivate, convert, and elevate your brand. We combine cutting-edge technology with award-winning design to reimagine your digital reality." />
+  <meta name="keywords"
+    content="digital agency, web development, immersive design, 3D web experiences, digital transformation, branding, marketing strategy, VYZE Labs" />
+  <meta name="author" content="VYZE Labs" />
+  <meta name="theme-color" content="#ffffff" />
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="VYZE Labs | Sign in. Shine out." />
+  <meta property="og:description"
+    content="Crafting immersive digital experiences that captivate, convert, and elevate your brand. Digital Reality Reimagined." />
+  <meta property="og:image" content="/src/assets/images/favicon.png" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="VYZE Labs | Sign in. Shine out." />
+  <meta name="twitter:description"
+    content="Crafting immersive digital experiences that captivate, convert, and elevate your brand. Digital Reality Reimagined." />
+  <meta name="twitter:image" content="/src/assets/images/favicon.png" />
+  <!-- Meta Pixel Code -->
+  <script>
+    !function (f, b, e, v, n, t, s) {
+      if (f.fbq) return; n = f.fbq = function () {
+        n.callMethod ?
+          n.callMethod.apply(n, arguments) : n.queue.push(arguments)
+      };
+      if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0';
+      n.queue = []; t = b.createElement(e); t.async = !0;
+      t.src = v; s = b.getElementsByTagName(e)[0];
+      s.parentNode.insertBefore(t, s)
+    }(window, document, 'script',
+      'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1451764152658901');
+    fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none"
+      src="https://www.facebook.com/tr?id=1451764152658901&ev=PageView&noscript=1" /></noscript>
+  <!-- End Meta Pixel Code -->
+</head>
+
+<body>
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+
 </html>
