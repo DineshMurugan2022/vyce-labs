@@ -1,0 +1,67 @@
+.about-page {
+    padding-top: var(--nav-height);
+    min-height: 100vh;
+    color: var(--color-text);
+    overflow: hidden;
+}
+
+.about-hero {
+    text-align: center;
+    padding: 100px 20px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.about-hero h1 {
+    font-size: 3.5rem;
+    margin-bottom: 20px;
+    background: linear-gradient(to right, #fff, #7b7b7b);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.about-hero p {
+    font-size: 1.2rem;
+    color: rgba(255, 255, 255, 0.7);
+    line-height: 1.6;
+}
+
+.timeline-section {
+    padding: 100px 20px;
+    max-width: var(--container-width);
+    margin: 0 auto;
+    position: relative;
+}
+
+.timeline-item {
+    display: flex;
+    margin-bottom: 100px;
+    opacity: 0;
+    /* Hidden initially for GSAP */
+    transform: translateY(50px);
+}
+
+.timeline-year {
+    flex: 0 0 150px;
+    font-size: 3rem;
+    font-weight: 800;
+    color: var(--color-primary);
+    opacity: 0.5;
+}
+
+.timeline-content {
+    border-left: 2px solid var(--color-surface);
+    padding-left: 40px;
+    max-width: 600px;
+}
+
+.timeline-content h3 {
+    font-size: 2rem;
+    margin-bottom: 16px;
+}
+
+.timeline-content p {
+    color: rgba(255, 255, 255, 0.6);
+    line-height: 1.6;
+}

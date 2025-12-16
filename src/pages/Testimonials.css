@@ -1,0 +1,87 @@
+.testimonials-page {
+    padding-top: var(--nav-height);
+    min-height: 100vh;
+    padding-bottom: 100px;
+}
+
+.testimonials-hero {
+    text-align: center;
+    padding: 80px 20px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.testimonials-hero h1 {
+    font-size: 3.5rem;
+    margin-bottom: 20px;
+}
+
+.testimonials-hero p {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 1.2rem;
+}
+
+.testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 40px;
+    max-width: var(--container-width);
+    margin: 60px auto 0;
+    padding: 0 20px;
+}
+
+.testimonial-card {
+    background: var(--color-surface);
+    padding: 40px;
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    position: relative;
+}
+
+.quote-icon {
+    font-size: 4rem;
+    color: var(--color-primary);
+    opacity: 0.2;
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    font-family: serif;
+}
+
+.testimonial-text {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-bottom: 30px;
+    position: relative;
+    z-index: 1;
+    font-style: italic;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.client-info {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.client-avatar {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: var(--color-surface-hover);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    color: var(--color-primary);
+}
+
+.client-details h4 {
+    font-size: 1rem;
+    margin-bottom: 4px;
+}
+
+.client-details span {
+    font-size: 0.85rem;
+    color: rgba(255, 255, 255, 0.5);
+}

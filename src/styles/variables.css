@@ -1,0 +1,12 @@
+:root {
+  --color-bg: #050510;
+  --color-text: #ffffff;
+  --color-primary: #6C63FF;
+  --color-accent: #00f2ff;
+  --color-surface: rgba(255, 255, 255, 0.05);
+  --color-surface-hover: rgba(255, 255, 255, 0.1);
+  --font-main: 'Inter', sans-serif;
+  --transition-smooth: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+  --container-width: 1200px;
+  --nav-height: 80px;
+}
